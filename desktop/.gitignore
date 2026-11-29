@@ -1,0 +1,46 @@
+# 依赖
+node_modules/
+
+# 打包产物
+BiliFav/
+BiliFav-portable/
+dist/
+*.asar
+
+# 运行时数据（**绝对不要提交**，这里可能有登录态）
+cookies.json
+config.json
+*.db
+*.db-journal
+
+# 下载的测试视频
+_out_*/
+_test_*/
+*.mp4
+*.m4s
+*.part
+
+# 测试截图
+_smoke*.png
+_fresh.png
+_season*.png
+_fav_check.png
+*.log
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------
+# bin/ffmpeg.exe 有 58 MB（GitHub 单文件上限 100 MB、仓库建议 <1 GB）。
+# 只发布源码的话不带它 —— 打包出来的 Release zip 里会带上。
+# 克隆了源码想自己 build，把任意 ffmpeg.exe 丢进 desktop/bin/ 即可，
+# 或者直接让程序去 PATH / Bilidown 目录里找。
+# ---------------------------------------------------------------
+bin/ffmpeg.exe
+

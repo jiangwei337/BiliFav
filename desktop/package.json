@@ -1,0 +1,24 @@
+{
+  "name": "bilifav",
+  "version": "2.4.1",
+  "description": "B站视频 / 收藏夹 / 合集批量下载器",
+  "main": "src/main.js",
+  "author": "",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "node build-portable.js",
+    "check": "node tools/check-secrets.js",
+    "test:core": "node test/core-test.js",
+    "test:season": "node test/season-paths.js",
+    "test:plan": "node test/plan-and-index.js",
+    "test:nested": "node test/nested-season.js",
+    "test:outputs": "node test/outputs-unit.js",
+    "test:e2e": "node test/e2e-custom-outputs.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "rcedit": "^5.0.1"
+  }
+}

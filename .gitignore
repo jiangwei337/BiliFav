@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+
+# 打包产物
+BiliFav/
+BiliFav-portable/
+dist/
+*.asar
+
+# Release 压缩包（用 GitHub Releases 发，不进仓库）
+*.zip
+
+# 本地发布备忘（自己看，不推）
+发布到GitHub.md
+
+# 运行时数据（**绝对不要提交**，这里可能有登录态）
+cookies.json
+config.json
+*.db
+*.db-journal
+
+# 下载的测试视频
+_out_*/
+_test_*/
+*.mp4
+*.m4s
+*.part
+
+# 测试截图
+_*.png
+*.log
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+# 统一换行符：仓库里存 LF，Windows 检出时转 CRLF
+* text=auto eol=crlf
+
+# 明确的二进制，别做任何转换
+*.png binary
+*.ico binary
+*.exe binary
+*.dll binary
+*.asar binary
+
+# 脚本 / 配置用 LF，避免在 Linux / CI 上跑不了
+*.sh text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+
+# bat 必须是 CRLF，否则 cmd 解析会出问题
+*.bat text eol=crlf
